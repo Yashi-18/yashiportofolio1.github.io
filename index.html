@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - John Doe</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-gray-50 transition-colors duration-300">
+    <!-- Navigation -->
+    <nav
+      class="fixed top-0 w-full bg-white/80 backdrop-blur-md shadow-sm z-50 transition-colors duration-300"
+    >
+      <div class="container mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+          <div class="text-2xl font-bold flex items-center gap-0">
+            <span class="gradient-text">Dz</span
+            ><span class="logo-aky">aky</span>
+          </div>
+
+          <div class="hidden md:flex space-x-8">
+            <a
+              href="#home"
+              class="nav-link text-gray-700 hover:text-purple-600 font-medium"
+              >Beranda</a
+            >
+            <a
+              href="#about"
+              class="nav-link text-gray-700 hover:text-purple-600 font-medium"
+              >Tentang</a
+            >
+            <a
+              href="#portfolio"
+              class="nav-link text-gray-700 hover:text-purple-600 font-medium"
+              >Portfolio</a
+            >
+            <a
+              href="#contact"
+              class="nav-link text-gray-700 hover:text-purple-600 font-medium"
+              >Kontak</a
+            >
+          </div>
+          <div class="flex items-center space-x-4">
+            <button
+              id="darkModeToggle"
+              class="p-2 rounded-lg hover:bg-gray-100 transition-colors"
+            >
+              <i class="fas fa-moon text-gray-600"></i>
+            </button>
+            <button id="mobileMenuToggle" class="md:hidden p-2">
+              <i class="fas fa-bars text-gray-600"></i>
+            </button>
+          </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden md:hidden mt-4 pb-4">
+          <a href="#home" class="block py-2 text-gray-700 hover:text-purple-600"
+            >Beranda</a
+          >
+          <a
+            href="#about"
+            class="block py-2 text-gray-700 hover:text-purple-600"
+            >Tentang</a
+          >
+          <a
+            href="#portfolio"
+            class="block py-2 text-gray-700 hover:text-purple-600"
+            >Portfolio</a
+          >
+          <a
+            href="#contact"
+            class="block py-2 text-gray-700 hover:text-purple-600"
+            >Kontak</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- Home Section -->
+    <section
+      id="home"
+      class="min-h-screen flex items-center justify-center pt-16 hero-bg"
+    >
+      <div class="container mx-auto px-6">
+        <div class="flex flex-col md:flex-row items-center justify-between">
+          <div class="md:w-1/2 mb-10 md:mb-0 fade-in">
+            <h1
+              class="hero-text text-5xl md:text-6xl font-bold text-gray-800 mb-4"
+            >
+              Halo, Saya
+              <span class="gradient-text">Rezad Dzaky Asshidiqie</span>
+            </h1>
+            <p class="text-xl text-gray-600 mb-8">
+              Full Stack Developer & UI/UX Designer
+            </p>
+            <p class="text-gray-600 mb-8 leading-relaxed">
+              Saya menciptakan pengalaman digital yang indah dan fungsional.
+              Dengan passion dalam teknologi dan desain, saya mengubah ide
+              menjadi kenyataan.
+            </p>
+            <div class="hero-buttons flex space-x-4">
+              <a
+                href="#portfolio"
+                class="bg-gradient-to-r from-purple-600 to-indigo-600 text-white px-8 py-3 rounded-full hover:shadow-lg transition-all duration-300 transform hover:scale-105"
+              >
+                Lihat Portfolio
+              </a>
+              <a
+                href="#contact"
+                class="border-2 border-purple-600 text-purple-600 px-8 py-3 rounded-full hover:bg-purple-600 hover:text-white transition-all duration-300"
+              >
+                Hubungi Saya
+              </a>
+            </div>
+            <div class="flex space-x-4 mt-8">
+              <a
+                href="#"
+                class="text-gray-600 hover:text-purple-600 transition-colors"
+              >
+                <i class="fab fa-github text-2xl"></i>
+              </a>
+              <a
+                href="#"
+                class="text-gray-600 hover:text-purple-600 transition-colors"
+              >
+                <i class="fab fa-linkedin text-2xl"></i>
+              </a>
+              <a
+                href="#"
+                class="text-gray-600 hover:text-purple-600 transition-colors"
+              >
+                <i class="fab fa-twitter text-2xl"></i>
+              </a>
+              <a
+                href="#"
+                class="text-gray-600 hover:text-purple-600 transition-colors"
+              >
+                <i class="fab fa-instagram text-2xl"></i>
+              </a>
+            </div>
+          </div>
+          <div class="md:w-1/2 flex justify-center fade-in">
+            <div class="relative">
+              <div
+                class="gradient-effect w-80 h-80 rounded-full absolute -top-10 -right-10 opacity-20 blur-3xl"
+              ></div>
+              <img
+                src="images/photo_2025-12-18_20-53-49.jpg"
+                alt="Profile"
+                class="profile-img relative rounded-full w-80 h-80 object-cover shadow-2xl"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+      <div class="container mx-auto px-6">
+        <h2 class="section-title text-4xl font-bold text-center mb-12 fade-in">
+          Tentang <span class="gradient-text">Saya</span>
+        </h2>
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="fade-in">
+            <h3 class="text-2xl font-semibold mb-4 text-gray-800">
+              Perjalanan Saya
+            </h3>
+            <p class="text-gray-600 mb-4 leading-relaxed">
+              Saya memulai perjalanan belajar web development dari hal-hal
+              dasar, seperti membuat struktur halaman menggunakan HTML dan
+              mengatur tampilan dengan CSS. Pada awalnya, saya banyak mencoba
+              dan melakukan kesalahan, namun dari situlah saya memahami konsep
+              layout dan desain yang lebih baik.
+            </p>
+            <p class="text-gray-600 mb-6 leading-relaxed">
+              Portofolio ini menjadi bukti proses belajar saya, mulai dari
+              proyek sederhana hingga desain yang lebih rapi dan terstruktur.
+              Saya percaya bahwa setiap langkah kecil yang saya lakukan akan
+              membantu saya berkembang menjadi lebih baik di bidang ini.
+            </p>
+          </div>
+          <div class="fade-in">
+            <h3 class="text-2xl font-semibold mb-6 text-gray-800">Keahlian</h3>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 gap-6">
+              <!-- HTML -->
+              <div
+                class="bg-gray-50 rounded-xl p-5 flex flex-col items-center shadow-sm hover:shadow-md transition"
+              >
+                <img src="images/html.png" alt="HTML" class="w-16 h-16 mb-3" />
+                <p class="text-gray-700 font-semibold">HTML</p>
+              </div>
+
+              <!-- CSS -->
+              <div
+                class="bg-gray-50 rounded-xl p-5 flex flex-col items-center shadow-sm hover:shadow-md transition"
+              >
+                <img src="images/css.png" alt="CSS" class="w-16 h-16 mb-3" />
+                <p class="text-gray-700 font-semibold">CSS</p>
+              </div>
+
+              <!-- Tailwind -->
+              <div
+                class="bg-gray-50 rounded-xl p-5 flex flex-col items-center shadow-sm hover:shadow-md transition"
+              >
+                <img
+                  src="images/tailwind.png"
+                  alt="Tailwind CSS"
+                  class="w-16 h-16 mb-3"
+                />
+                <p class="text-gray-700 font-semibold">Tailwind CSS</p>
+              </div>
+
+              <!-- JavaScript -->
+              <div
+                class="bg-gray-50 rounded-xl p-5 flex flex-col items-center shadow-sm hover:shadow-md transition"
+              >
+                <img
+                  src="images/boostrap.png"
+                  alt="Bootstrap"
+                  class="w-16 h-16 mb-3"
+                />
+                <p class="text-gray-700 font-semibold">Bootstrap</p>
+              </div>
+
+              <!-- Python -->
+              <div
+                class="bg-gray-50 rounded-xl p-5 flex flex-col items-center shadow-sm hover:shadow-md transition"
+              >
+                <img
+                  src="images/python.png"
+                  alt="Python"
+                  class="w-16 h-16 mb-3"
+                />
+                <p class="text-gray-700 font-semibold">Python</p>
+              </div>
+
+              <!-- Git -->
+              <div
+                class="bg-gray-50 rounded-xl p-5 flex flex-col items-center shadow-sm hover:shadow-md transition"
+              >
+                <img src="images/git.png" alt="Git" class="w-16 h-16 mb-3" />
+                <p class="text-gray-700 font-semibold">Git</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 bg-gray-50">
+      <div class="container mx-auto px-6">
+        <h2 class="section-title text-4xl font-bold text-center mb-12 fade-in">
+          Proyek <span class="gradient-text">Saya</span>
+        </h2>
+        <div class="flex justify-center mb-8 fade-in">
+          <div class="flex flex-wrap gap-2 bg-white p-2 rounded-lg shadow-sm">
+            <button
+              class="filter-btn px-4 py-2 rounded-md text-gray-700 hover:bg-purple-100 hover:text-purple-600 transition-colors active"
+              data-filter="all"
+            >
+              Semua
+            </button>
+            <button
+              class="filter-btn px-4 py-2 rounded-md text-gray-700 hover:bg-purple-100 hover:text-purple-600 transition-colors"
+              data-filter="web"
+            >
+              Arabiah
+            </button>
+            <button
+              class="filter-btn px-4 py-2 rounded-md text-gray-700 hover:bg-purple-100 hover:text-purple-600 transition-colors"
+              data-filter="mobile"
+            >
+              Tahajji
+            </button>
+            <button
+              class="filter-btn px-4 py-2 rounded-md text-gray-700 hover:bg-purple-100 hover:text-purple-600 transition-colors"
+              data-filter="design"
+            >
+              Web
+            </button>
+          </div>
+        </div>
+        <div class="portfolio-grid grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Project 1 - Arabiah -->
+          <div
+            class="portfolio-item card-hover bg-white rounded-lg overflow-hidden shadow-lg fade-in"
+            data-category="web"
+          >
+            <img
+              src="images/thumbnail syarh.png"
+              alt="Arabiah Project 1"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2 text-gray-800">
+                Syarah Surat Al-Kautsar
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Penjelasan syarah singkat surat Al-Kautsar dgn bahasa arab
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                  >Arabiah</span
+                >
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                  >Syarh</span
+                >
+              </div>
+              <div class="flex flex-wrap gap-4">
+                <a
+                  href="https://youtu.be/tz6usGoHwUc"
+                  class="text-purple-600 hover:text-purple-800 transition-colors"
+                  target="_blank"
+                >
+                  <i class="fas fa-external-link-alt"></i> Lihat Proyek
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 - Tahajji -->
+          <div
+            class="portfolio-item card-hover bg-white rounded-lg overflow-hidden shadow-lg fade-in"
+            data-category="mobile"
+          >
+            <img
+              src="images/الفوائد من التحج.png"
+              alt="Tahajji Project 1"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2 text-gray-800">
+                Aplikasi Pengingat Tahajji
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Aplikasi mobile untuk membantu pengguna mengingat dan melacak
+                waktu tahajji dengan notifikasi otomatis.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                  >Tahajji</span
+                >
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                  >Qaidah Samiriyyah</span
+                >
+              </div>
+              <div class="flex flex-wrap gap-4">
+                <a
+                  href="https://drive.google.com/file/d/1t7CxqVS4MClP99JbvfciP4wTX7guvZ6I/view?usp=sharing"
+                  class="text-purple-600 hover:text-purple-800 transition-colors"
+                  target="_blank"
+                >
+                  <i class="fas fa-external-link-alt"></i> Lihat Proyek
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 - Web -->
+          <div
+            class="portfolio-item card-hover bg-white rounded-lg overflow-hidden shadow-lg fade-in"
+            data-category="design"
+          >
+            <img
+              src="images/web1.png"
+              alt="Web Project 1"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2 text-gray-800">
+                Belajar Python
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Website profil perusahaan modern dengan desain responsive dan
+                animasi yang menarik.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                  >Vs Code</span
+                >
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                  >Python</span
+                >
+              </div>
+              <div class="flex flex-wrap gap-4">
+                <a
+                  href="https://github.com/Yashi-18/python3-basic/tree/main/Tugas"
+                  class="text-purple-600 hover:text-purple-800 transition-colors"
+                  target="_blank"
+                >
+                  <i class="fab fa-github"></i> Lihat Di GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 4 - Arabiah -->
+          <div
+            class="portfolio-item card-hover bg-white rounded-lg overflow-hidden shadow-lg fade-in"
+            data-category="web"
+          >
+            <img
+              src="images/Kisah.png"
+              alt="Arabiah Project 2"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2 text-gray-800">
+                Kisah Walidain Arabiah
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Santri menceritakan kisah tentang orang tua mereka dalam bahasa
+                arab
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                  >Arabiah</span
+                >
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                  >Kisah</span
+                >
+              </div>
+              <div class="flex flex-wrap gap-4">
+                <a
+                  href="https://www.youtube.com/watch?v=uzhdeax8kbs"
+                  class="text-purple-600 hover:text-purple-800 transition-colors"
+                  target="_blank"
+                >
+                  <i class="fas fa-external-link-alt"></i> Lihat Proyek
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 5 - Tahajji -->
+          <div
+            class="portfolio-item card-hover bg-white rounded-lg overflow-hidden shadow-lg fade-in"
+            data-category="mobile"
+          >
+            <img
+              src="images/Rezad DZaky.png"
+              alt="Tahajji Project 2"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2 text-gray-800">
+                Ujian Tahajji
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Ujian Men-tahajji Qaidah Samiriyyah & Al-Quran
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                  >Qaidah Samiriyyah</span
+                >
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                  >Tahajji</span
+                >
+              </div>
+              <div class="flex flex-wrap gap-4">
+                <a
+                  href="https://drive.google.com/file/d/1bU7rpjdNq29ZsWmv_cMNXqXBeUNU7Oin/view?usp=sharing"
+                  class="text-purple-600 hover:text-purple-800 transition-colors"
+                  target="_blank"
+                >
+                  <i class="fas fa-external-link-alt"></i> Lihat Proyek
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 6 - Web -->
+          <div
+            class="portfolio-item card-hover bg-white rounded-lg overflow-hidden shadow-lg fade-in"
+            data-category="design"
+          >
+            <img
+              src="images/slicing.png"
+              alt="Web Project 2"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2 text-gray-800">
+                Slicing Landing Page E-Learning
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Slicing dengan mengambil tema "Bolu Susu Lembang" berdesain
+                landing page e-learning menjadi kode HTML dan Tailwind CSS yang
+                responsif dan menarik.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                  >HTML</span
+                >
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                  >Tailwind CSS</span
+                >
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                  >JavaScript</span
+                >
+              </div>
+              <div class="flex flex-wrap gap-4">
+                <a
+                  href="https://yashi-18.github.io/slicing.github.io/"
+                  class="text-purple-600 hover:text-purple-800 transition-colors"
+                  target="_blank"
+                >
+                  <i class="fas fa-external-link-alt"></i> Lihat Proyek
+                </a>
+                <a
+                  href="https://github.com/Yashi-18/slicing.github.io"
+                  class="text-purple-600 hover:text-purple-800 transition-colors"
+                  target="_blank"
+                >
+                  <i class="fab fa-github"></i> GitHub
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+      <div class="container mx-auto px-6">
+        <h2 class="section-title text-4xl font-bold text-center mb-12 fade-in">
+          Hubungi <span class="gradient-text">Saya</span>
+        </h2>
+        <div class="max-w-4xl mx-auto">
+          <div class="contact-grid grid md:grid-cols-2 gap-12">
+            <div class="fade-in">
+              <h3 class="text-2xl font-semibold mb-6 text-gray-800">
+                Contact ME !
+              </h3>
+              <p class="text-gray-600 mb-8">
+                Saya selalu terbuka untuk diskusi tentang proyek baru, ide
+                kreatif, atau peluang untuk menjadi bagian dari visi Anda.
+              </p>
+              <div class="space-y-4">
+                <div class="flex items-center space-x-4">
+                  <div
+                    class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center flex-shrink-0"
+                  >
+                    <i class="fas fa-envelope text-purple-600"></i>
+                  </div>
+                  <div>
+                    <p class="text-gray-600">Email</p>
+                    <p class="text-gray-800 font-medium break-all">
+                      siyashidyzaa04@gmail.com
+                    </p>
+                  </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                  <div
+                    class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center flex-shrink-0"
+                  >
+                    <i class="fas fa-phone text-purple-600"></i>
+                  </div>
+                  <div>
+                    <p class="text-gray-600">Telepon</p>
+                    <p class="text-gray-800 font-medium">+62 882 0000 31155</p>
+                  </div>
+                </div>
+                <div class="flex items-center space-x-4">
+                  <div
+                    class="w-12 h-12 bg-purple-100 rounded-full flex items-center justify-center flex-shrink-0"
+                  >
+                    <i class="fas fa-map-marker-alt text-purple-600"></i>
+                  </div>
+                  <div>
+                    <p class="text-gray-600">Lokasi</p>
+                    <p class="text-gray-800 font-medium">Bandung, Indonesia</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="fade-in">
+              <form id="contactForm" class="space-y-6">
+                <div>
+                  <label class="block text-gray-700 font-medium mb-2"
+                    >Nama</label
+                  >
+                  <input
+                    type="text"
+                    required
+                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-600 transition-colors"
+                    placeholder="Nama Anda"
+                  />
+                </div>
+                <div>
+                  <label class="block text-gray-700 font-medium mb-2"
+                    >Email</label
+                  >
+                  <input
+                    type="email"
+                    required
+                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-600 transition-colors"
+                    placeholder="email@example.com"
+                  />
+                </div>
+                <div>
+                  <label class="block text-gray-700 font-medium mb-2"
+                    >Subjek</label
+                  >
+                  <input
+                    type="text"
+                    required
+                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-600 transition-colors"
+                    placeholder="Subjek pesan"
+                  />
+                </div>
+                <div>
+                  <label class="block text-gray-700 font-medium mb-2"
+                    >Pesan</label
+                  >
+                  <textarea
+                    required
+                    rows="4"
+                    class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:border-purple-600 transition-colors resize-none"
+                    placeholder="Tulis pesan Anda..."
+                  ></textarea>
+                </div>
+                <button
+                  type="submit"
+                  class="w-full bg-gradient-to-r from-purple-600 to-indigo-600 text-white py-3 rounded-lg hover:shadow-lg transition-all duration-300 transform hover:scale-105"
+                >
+                  Kirim Pesan
+                </button>
+              </form>
+              <div
+                id="successMessage"
+                class="hidden mt-4 p-4 bg-green-100 text-green-700 rounded-lg"
+              >
+                <i class="fas fa-check-circle mr-2"></i>
+                Pesan Anda telah berhasil dikirim!
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-8">
+      <div class="container mx-auto px-6">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="mb-4 md:mb-0">
+            <p>&copy; 2025 _rezadzaky. All rights reserved.</p>
+          </div>
+          <div class="flex space-x-6">
+            <a
+              href="https://github.com/Yashi-18"
+              class="hover:text-purple-400 transition-colors"
+              target="_blank"
+            >
+              <i class="fab fa-github text-xl"></i>
+            </a>
+            <a href="#" class="hover:text-purple-400 transition-colors">
+              <i class="fab fa-linkedin text-xl"></i>
+            </a>
+            <a href="#" class="hover:text-purple-400 transition-colors">
+              <i class="fab fa-twitter text-xl"></i>
+            </a>
+            <a
+              href="https://www.instagram.com/rezaddzky_18/"
+              class="hover:text-purple-400 transition-colors"
+              target="_blank"
+            >
+              <i class="fab fa-instagram text-xl"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Dark mode toggle
+      const darkModeToggle = document.getElementById('darkModeToggle');
+      const body = document.body;
+      const icon = darkModeToggle.querySelector('i');
+
+      // Check for saved dark mode preference
+      if (localStorage.getItem('darkMode') === 'true') {
+        body.classList.add('dark');
+        icon.classList.remove('fa-moon');
+        icon.classList.add('fa-sun');
+      }
+
+      darkModeToggle.addEventListener('click', () => {
+        body.classList.toggle('dark');
+        if (body.classList.contains('dark')) {
+          icon.classList.remove('fa-moon');
+          icon.classList.add('fa-sun');
+          localStorage.setItem('darkMode', 'true');
+        } else {
+          icon.classList.remove('fa-sun');
+          icon.classList.add('fa-moon');
+          localStorage.setItem('darkMode', 'false');
+        }
+      });
+
+      // Mobile menu toggle
+      const mobileMenuToggle = document.getElementById('mobileMenuToggle');
+      const mobileMenu = document.getElementById('mobileMenu');
+
+      mobileMenuToggle.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+      });
+
+      // Smooth scroll for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener('click', function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute('href'));
+          if (target) {
+            target.scrollIntoView({
+              behavior: 'smooth',
+              block: 'start',
+            });
+            // Close mobile menu if open
+            mobileMenu.classList.add('hidden');
+          }
+        });
+      });
+
+      // Active navigation link
+      const sections = document.querySelectorAll('section');
+      const navLinks = document.querySelectorAll('.nav-link');
+
+      window.addEventListener('scroll', () => {
+        let current = '';
+        sections.forEach((section) => {
+          const sectionTop = section.offsetTop;
+          const sectionHeight = section.clientHeight;
+          if (scrollY >= sectionTop - 200) {
+            current = section.getAttribute('id');
+          }
+        });
+
+        navLinks.forEach((link) => {
+          link.classList.remove('active');
+          if (link.getAttribute('href').slice(1) === current) {
+            link.classList.add('active');
+          }
+        });
+      });
+
+      // Fade in animation on scroll
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: '0px 0px -100px 0px',
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+
+            // Animate skill bars
+            if (entry.target.querySelector('.skill-bar')) {
+              const skillBars = entry.target.querySelectorAll('.skill-bar');
+              skillBars.forEach((bar) => {
+                const width = bar.getAttribute('data-width');
+                setTimeout(() => {
+                  bar.style.width = width;
+                }, 200);
+              });
+            }
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll('.fade-in').forEach((el) => {
+        observer.observe(el);
+      });
+
+      // Portfolio filter
+      const filterBtns = document.querySelectorAll('.filter-btn');
+      const portfolioItems = document.querySelectorAll('.portfolio-item');
+
+      filterBtns.forEach((btn) => {
+        btn.addEventListener('click', () => {
+          // Update active button
+          filterBtns.forEach((b) => {
+            b.classList.remove('active', 'bg-purple-100', 'text-purple-600');
+          });
+          btn.classList.add('active', 'bg-purple-100', 'text-purple-600');
+
+          const filter = btn.getAttribute('data-filter');
+
+          portfolioItems.forEach((item) => {
+            if (
+              filter === 'all' ||
+              item.getAttribute('data-category') === filter
+            ) {
+              item.style.display = 'block';
+              setTimeout(() => {
+                item.style.opacity = '1';
+                item.style.transform = 'scale(1)';
+              }, 10);
+            } else {
+              item.style.opacity = '0';
+              item.style.transform = 'scale(0.8)';
+              setTimeout(() => {
+                item.style.display = 'none';
+              }, 300);
+            }
+          });
+        });
+      });
+
+      // Contact form submission
+      const contactForm = document.getElementById('contactForm');
+      const successMessage = document.getElementById('successMessage');
+
+      contactForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+
+        // Simulate form submission
+        setTimeout(() => {
+          successMessage.classList.remove('hidden');
+          contactForm.reset();
+
+          // Hide success message after 5 seconds
+          setTimeout(() => {
+            successMessage.classList.add('hidden');
+          }, 5000);
+        }, 500);
+      });
+
+      // Add initial styles for portfolio items
+      portfolioItems.forEach((item) => {
+        item.style.transition = 'all 0.3s ease';
+      });
+
+      // Handle window resize for responsive adjustments
+      window.addEventListener('resize', () => {
+        // Close mobile menu on resize to desktop
+        if (window.innerWidth >= 768) {
+          mobileMenu.classList.add('hidden');
+        }
+      });
+    </script>
+  </body>
+</html>
