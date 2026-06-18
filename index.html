@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
@@ -40,10 +40,11 @@
               >Portfolio</a
             >
             <a
-              href="#mytask"
+              href="#pembelajaran"
               class="nav-link text-gray-700 hover:text-purple-600 font-medium"
-              >My Task</a
             >
+              Pembelajaran
+            </a>
             <a
               href="#contact"
               class="nav-link text-gray-700 hover:text-purple-600 font-medium"
@@ -78,12 +79,10 @@
             >Portfolio</a
           >
           <a
-            href="#mytask"
+            href="#pembelajaran"
             class="block py-2 text-gray-700 hover:text-purple-600"
+            >Pembelajaran</a
           >
-            My Task
-          </a>
-
           <a
             href="#contact"
             class="block py-2 text-gray-700 hover:text-purple-600"
@@ -108,7 +107,7 @@
               <span class="gradient-text">Rezad Dzaky Asshidiqie</span>
             </h1>
             <p class="text-xl text-gray-600 mb-8">
-              Full Stack Developer & UI/UX Designer
+              Pelajar Web Development & Python
             </p>
             <p class="text-gray-600 mb-8 leading-relaxed">
               Saya menciptakan pengalaman digital yang indah dan fungsional.
@@ -165,6 +164,7 @@
                 src="images/photo_2025-12-18_20-53-49.jpg"
                 alt="Profile"
                 class="profile-img relative rounded-full w-80 h-80 object-cover shadow-2xl"
+                loading="lazy"
               />
             </div>
           </div>
@@ -549,13 +549,299 @@
                 </a>
               </div>
             </div>
+            
+          </div>
+          <div
+            class="portfolio-item card-hover bg-white rounded-lg overflow-hidden shadow-lg fade-in"
+            data-category="design"
+          >
+            <img
+              src="images/dashboard.jpg"
+              alt="Web Project 2"
+              class="w-full h-48 object-cover"
+            />
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2 text-gray-800">
+                Aplikasi Perpustakaan Sederhana
+              </h3>
+              <p class="text-gray-600 mb-4">
+                Aplikasi Sederhana untuk mengelola data pengguna, termasuk fitur CRUD (Create, Read, Update, Delete)
+                dengan antarmuka yang responsif dan mudah digunakan.
+              </p>
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                  >Python</span
+                >
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                  >Django</span
+                >
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                  >Sqlite</span
+                >
+              </div>
+              <div class="flex flex-wrap gap-4">
+                <a
+                  href="https://rezaddzaky18.pythonanywhere.com/"
+                  class="text-purple-600 hover:text-purple-800 transition-colors"
+                  target="_blank"
+                >
+                  <i class="fas fa-external-link-alt"></i> Lihat Proyek
+                </a>
+                
+              </div>
+            </div>
+        </div>
+      </div>
+    </section>
+    <!-- Setoran Kitab Section -->
+    <section id="pembelajaran" class="py-20 bg-gray-50">
+      <div class="container mx-auto px-6">
+        <h2 class="section-title text-4xl font-bold text-center mb-4 fade-in">
+          Setoran <span class="gradient-text">Kitab & Hafalan</span>
+        </h2>
+
+        <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto fade-in">
+          Dokumentasi pembelajaran kitab, hafalan, dan setoran yang telah
+          diselesaikan selama proses belajar.
+        </p>
+
+        <!-- Statistik -->
+        <div class="grid md:grid-cols-3 gap-6 mb-12 fade-in">
+          <div class="bg-white rounded-lg shadow-md p-6 text-center">
+            <h3 class="text-4xl font-bold text-purple-600">3</h3>
+            <p class="text-gray-600 mt-2">Kitab Dipelajari</p>
+          </div>
+
+          <div class="bg-white rounded-lg shadow-md p-6 text-center">
+            <h3 class="text-4xl font-bold text-purple-600">10</h3>
+            <p class="text-gray-600 mt-2">Video Setoran</p>
+          </div>
+
+          <div class="bg-white rounded-lg shadow-md p-6 text-center">
+            <h3 class="text-4xl font-bold text-purple-600">10</h3>
+            <p class="text-gray-600 mt-2">Juz Al-Qur'an</p>
+          </div>
+        </div>
+
+        <!-- KITAB -->
+        <h3 class="text-2xl font-semibold mb-8 text-gray-800 fade-in">
+          Kitab yang Dipelajari
+        </h3>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+          <!-- Kitab 1 -->
+          <div
+            class="card-hover bg-white rounded-lg overflow-hidden shadow-lg fade-in"
+          >
+            <button
+              class="pdf-btn block w-full group"
+              data-pdf="syarh_matan/AQIDATUNA.pdf"
+            >
+              <img
+                src="syarh_matan/Aqidatuna.png"
+                class="w-full h-64 object-contain bg-white transition duration-300 hover:scale-105"
+                alt="Aqidatuna"
+              />
+            </button>
+
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2 text-gray-800">
+                Syarh Matan Aqidatuna
+              </h3>
+
+              <p class="text-gray-600 mb-4">
+                Ringkasan materi dan dokumentasi setoran kitab.
+              </p>
+
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                >
+                  PDF
+                </span>
+
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                >
+                  4 Video
+                </span>
+              </div>
+
+              <div class="flex gap-4">
+                <button
+                  class="pdf-btn text-purple-600 hover:text-purple-800 transition-colors"
+                  data-pdf="syarh_matan/AQIDATUNA.pdf"
+                >
+                  <i class="fas fa-file-pdf"></i>
+                  PDF
+                </button>
+
+                <button
+                  class="video-btn text-purple-600 hover:text-purple-800 transition-colors"
+                  data-video="nabiyyuna"
+                >
+                  <i class="fas fa-video"></i>
+                  Video
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kitab 2 -->
+          <div
+            class="card-hover bg-white rounded-lg overflow-hidden shadow-lg fade-in"
+          >
+            <button
+              class="pdf-btn block w-full group"
+              data-pdf="syarh_matan/FATHUL_ALI.pdf"
+            >
+              <img
+                src="syarh_matan/Fathul_ali.png"
+                class="w-full h-64 object-contain bg-white transition duration-300 hover:scale-105"
+                alt="Fathul Ali"
+              />
+            </button>
+
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2 text-gray-800">
+                Syarh Matan Fathul Ali
+              </h3>
+
+              <p class="text-gray-600 mb-4">
+                Ringkasan materi dan dokumentasi setoran kitab.
+              </p>
+
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                >
+                  PDF
+                </span>
+
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                >
+                  4 Video
+                </span>
+              </div>
+
+              <div class="flex gap-4">
+                <button
+                  class="pdf-btn text-purple-600 hover:text-purple-800 transition-colors"
+                  data-pdf="syarh_matan/FATHUL_ALI.pdf"
+                >
+                  <i class="fas fa-file-pdf"></i>
+                  PDF
+                </button>
+
+                <button
+                  class="video-btn text-purple-600 hover:text-purple-800 transition-colors"
+                  data-video="nabiyyuna"
+                >
+                  <i class="fas fa-video"></i>
+                  Video
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kitab 3 -->
+          <div
+            class="card-hover bg-white rounded-lg overflow-hidden shadow-lg fade-in"
+          >
+            <button
+              class="pdf-btn block w-full group"
+              data-pdf="syarh_matan/NABIYYUNA.pdf"
+            >
+              <img
+                src="syarh_matan/Nabiyyuna.png"
+                class="w-full h-64 object-contain bg-white transition duration-300 hover:scale-105"
+                alt="Nabiyyuna"
+              />
+            </button>
+
+            <div class="p-6">
+              <h3 class="text-xl font-semibold mb-2 text-gray-800">
+                Syarh Matan Nabiyyuna
+              </h3>
+
+              <p class="text-gray-600 mb-4">
+                Ringkasan materi dan dokumentasi setoran kitab.
+              </p>
+
+              <div class="flex flex-wrap gap-2 mb-4">
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                >
+                  PDF
+                </span>
+
+                <span
+                  class="px-3 py-1 bg-purple-100 text-purple-600 rounded-full text-sm"
+                >
+                  4 Video
+                </span>
+              </div>
+
+              <div class="flex gap-4">
+                <button
+                  class="pdf-btn text-purple-600 hover:text-purple-800 transition-colors"
+                  data-pdf="syarh_matan/NABIYYUNA.pdf"
+                >
+                  <i class="fas fa-file-pdf"></i>
+                  PDF
+                </button>
+
+                <button
+                  class="video-btn text-purple-600 hover:text-purple-800 transition-colors"
+                  data-video="nabiyyuna"
+                >
+                  <i class="fas fa-video"></i>
+                  Video
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="bg-white rounded-xl shadow-lg overflow-hidden fade-in">
+          <img
+            src="syarh_matan/Al-Quran.JPG"
+            alt="Juz 29"
+            class="w-full h-64 object-cover"
+          />
+
+          <div class="p-8">
+            <span
+              class="inline-block px-3 py-1 bg-green-100 text-green-700 rounded-full text-sm mb-4"
+            >
+              Hafalan Al-Qur'an
+            </span>
+
+            <h3 class="text-2xl font-semibold text-gray-800 mb-3">Juz 29</h3>
+
+            <p class="text-gray-600 mb-6">
+              Dokumentasi setoran hafalan Al-Qur'an Juz 29 sebagai bagian dari
+              perjalanan menuntut ilmu.
+            </p>
+
+            <a
+              href="https://drive.google.com/file/d/10K6lXijLzvc9jQOlPCi4fGPlCNYChUhD/view?usp=drive_link"
+              target="_blank"
+              class="inline-flex items-center gap-2 text-purple-600 hover:text-purple-800 transition-colors"
+            >
+              <i class="fas fa-play-circle"></i>
+              Tonton Video
+            </a>
           </div>
         </div>
       </div>
     </section>
     <!-- My day section -->
     <!-- My Task Section -->
-    <section id="mytask" class="py-20 bg-white">
+    <section id="pembelajaran" class="py-20 bg-white">
       <div class="container mx-auto px-6">
         <h2 class="section-title text-4xl font-bold text-center mb-12 fade-in">
           My Task on <span class="gradient-text">My Day Off</span>
@@ -566,7 +852,11 @@
           <!-- Card 1 -->
           <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md fade-in">
             <div class="h-48 bg-gray-200 flex items-center justify-center">
-              <img src="images/adan.jpg" alt="" class="w-full h-48 object-cover">
+              <img
+                src="images/adan.jpg"
+                alt=""
+                class="w-full h-48 object-cover"
+              />
             </div>
             <div class="p-6">
               <h3 class="text-xl font-semibold mb-2 text-gray-800">
@@ -581,7 +871,7 @@
                   class="text-purple-600 hover:text-purple-800 transition-colors"
                   target="_blank"
                 >
-                  <i class="fas fa-external-link-alt"></i> Lihat video 
+                  <i class="fas fa-external-link-alt"></i> Lihat video
                 </a>
               </div>
             </div>
@@ -590,7 +880,11 @@
           <!-- Card 2 -->
           <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md fade-in">
             <div class="h-48 bg-gray-200 flex items-center justify-center">
-              <img src="images/ngajak.png" alt="" class="w-full h-48 object-cover">
+              <img
+                src="images/ngajak.png"
+                alt=""
+                class="w-full h-48 object-cover"
+              />
             </div>
             <div class="p-6">
               <h3 class="text-xl font-semibold mb-2 text-gray-800">
@@ -604,7 +898,11 @@
           <!-- Card 3 -->
           <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md fade-in">
             <div class="h-48 bg-gray-200 flex items-center justify-center">
-              <img src="images/marbot.jpg" alt="" class="w-full h-48 object-cover">
+              <img
+                src="images/marbot.jpg"
+                alt=""
+                class="w-full h-48 object-cover"
+              />
             </div>
             <div class="p-6">
               <h3 class="text-xl font-semibold mb-2 text-gray-800">
@@ -612,14 +910,19 @@
               </h3>
               <p class="text-gray-600 mb-4">
                 Mewawancarai marbot masjid tentang pengalaman mereka selama
-                menjalankan tugas serta memberikan hadiah sebagai bentuk apresiasi.
+                menjalankan tugas serta memberikan hadiah sebagai bentuk
+                apresiasi.
               </p>
             </div>
           </div>
           <!-- Card 4 -->
           <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md fade-in">
             <div class="h-48 bg-gray-200 flex items-center justify-center">
-              <img src="images/setoran.jpg" alt="" class="w-full h-48 object-cover">
+              <img
+                src="images/setoran.jpg"
+                alt=""
+                class="w-full h-48 object-cover"
+              />
             </div>
             <div class="p-6">
               <h3 class="text-xl font-semibold mb-2 text-gray-800">
@@ -633,21 +936,30 @@
           <!-- Card 5-->
           <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md fade-in">
             <div class="h-48 bg-gray-200 flex items-center justify-center">
-              <img src="images/nasihat.jpg" alt="" class="w-full h-48 object-cover">
+              <img
+                src="images/nasihat.jpg"
+                alt=""
+                class="w-full h-48 object-cover"
+              />
             </div>
             <div class="p-6">
               <h3 class="text-xl font-semibold mb-2 text-gray-800">
                 Berbicara empat mata dgn Abi
               </h3>
               <p class="text-gray-600 mb-4">
-                Bercakap-cakap dgn orang tua untuk meminta nasihat dan berbagi cerita
+                Bercakap-cakap dgn orang tua untuk meminta nasihat dan berbagi
+                cerita
               </p>
             </div>
           </div>
           <!-- Card 6 -->
           <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md fade-in">
             <div class="h-48 bg-gray-200 flex items-center justify-center">
-              <img src="images/Menu.png" alt="" class="w-full h-48 object-cover">
+              <img
+                src="images/Menu.png"
+                alt=""
+                class="w-full h-48 object-cover"
+              />
             </div>
             <div class="p-6">
               <h3 class="text-xl font-semibold mb-2 text-gray-800">
@@ -661,7 +973,11 @@
           <!-- Card 7 -->
           <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md fade-in">
             <div class="h-48 bg-gray-200 flex items-center justify-center">
-              <img src="images/Kajian.jpg" alt="" class="w-full h-48 object-cover">
+              <img
+                src="images/Kajian.jpg"
+                alt=""
+                class="w-full h-48 object-cover"
+              />
             </div>
             <div class="p-6">
               <h3 class="text-xl font-semibold mb-2 text-gray-800">
@@ -675,21 +991,30 @@
           <!-- Card 8 -->
           <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md fade-in">
             <div class="h-48 bg-gray-200 flex items-center justify-center">
-              <img src="images/online.png" alt="" class="w-full h-48 object-cover">
+              <img
+                src="images/online.png"
+                alt=""
+                class="w-full h-48 object-cover"
+              />
             </div>
             <div class="p-6">
               <h3 class="text-xl font-semibold mb-2 text-gray-800">
                 Menyimak Kajian Online Asatidzah Ahlussunnah
               </h3>
               <p class="text-gray-600 mb-4">
-               Menonton Link kajian dengan tema yang ditentukan dan mencatatnya.
+                Menonton Link kajian dengan tema yang ditentukan dan
+                mencatatnya.
               </p>
             </div>
           </div>
           <!-- Card 9 -->
           <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md fade-in">
             <div class="h-48 bg-gray-200 flex items-center justify-center">
-              <img src="images/jurnal.png" alt="" class="w-full h-48 object-cover">
+              <img
+                src="images/jurnal.png"
+                alt=""
+                class="w-full h-48 object-cover"
+              />
             </div>
             <div class="p-6">
               <h3 class="text-xl font-semibold mb-2 text-gray-800">
@@ -704,7 +1029,11 @@
           <!-- Card 10 -->
           <div class="bg-gray-50 rounded-lg overflow-hidden shadow-md fade-in">
             <div class="h-48 bg-gray-200 flex items-center justify-center">
-              <img src="images/vlog.png" alt="" class="w-full h-48 object-cover">
+              <img
+                src="images/vlog.png"
+                alt=""
+                class="w-full h-48 object-cover"
+              />
             </div>
             <div class="p-6">
               <h3 class="text-xl font-semibold mb-2 text-gray-800">
@@ -719,7 +1048,7 @@
                   class="text-purple-600 hover:text-purple-800 transition-colors"
                   target="_blank"
                 >
-                  <i class="fas fa-external-link-alt"></i> Lihat video 
+                  <i class="fas fa-external-link-alt"></i> Lihat video
                 </a>
               </div>
             </div>
@@ -880,6 +1209,48 @@
         </div>
       </div>
     </footer>
+
+    <!-- pdf modal -->
+    <div
+      id="pdfModal"
+      class="fixed inset-0 bg-black/70 hidden items-center justify-center z-50 p-4"
+    >
+      <div class="bg-white rounded-xl w-full max-w-5xl h-[90vh] relative">
+        <div class="flex justify-between items-center p-4 border-b">
+          <h3 class="text-lg font-semibold">Preview PDF</h3>
+
+          <button
+            id="closePdfModal"
+            class="text-2xl text-gray-600 hover:text-red-500"
+          >
+            &times;
+          </button>
+        </div>
+
+        <iframe
+          id="pdfViewer"
+          src=""
+          class="w-full h-[calc(90vh-70px)]"
+        ></iframe>
+      </div>
+    </div>
+    <!-- VIDEO MODAL -->
+    <div
+      id="videoModal"
+      class="fixed inset-0 bg-black/70 hidden items-center justify-center z-50 p-4"
+    >
+      <div class="bg-white rounded-xl w-full max-w-lg">
+        <div class="flex justify-between items-center p-4 border-b">
+          <h3 id="videoTitle" class="font-semibold text-lg">Video Setoran</h3>
+
+          <button id="closeVideoModal" class="text-2xl hover:text-red-500">
+            &times;
+          </button>
+        </div>
+
+        <div id="videoList" class="p-6 space-y-3"></div>
+      </div>
+    </div>
 
     <script>
       // Dark mode toggle
@@ -1047,6 +1418,122 @@
         if (window.innerWidth >= 768) {
           mobileMenu.classList.add('hidden');
         }
+      });
+
+      const pdfModal = document.getElementById('pdfModal');
+      const pdfViewer = document.getElementById('pdfViewer');
+      const closePdfModal = document.getElementById('closePdfModal');
+
+      document.querySelectorAll('.pdf-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const pdfPath = btn.dataset.pdf;
+
+          pdfViewer.src = pdfPath;
+
+          pdfModal.classList.remove('hidden');
+          pdfModal.classList.add('flex');
+        });
+      });
+
+      closePdfModal.addEventListener('click', () => {
+        pdfModal.classList.add('hidden');
+        pdfModal.classList.remove('flex');
+
+        pdfViewer.src = '';
+      });
+
+      pdfModal.addEventListener('click', (e) => {
+        if (e.target === pdfModal) {
+          pdfModal.classList.add('hidden');
+          pdfModal.classList.remove('flex');
+
+          pdfViewer.src = '';
+        }
+      });
+      // video modal
+      const videoModal = document.getElementById('videoModal');
+      const closeVideoModal = document.getElementById('closeVideoModal');
+      const videoList = document.getElementById('videoList');
+      const videoTitle = document.getElementById('videoTitle');
+
+      const videos = {
+        nabiyyuna: [
+          {
+            title: 'Marhalah 1',
+            url: 'https://drive.google.com/file/d/1kpVGYIG2LK0ieum_O3iimfIOq3QOgCag/view?usp=drive_link',
+          },
+          {
+            title: 'Marhalah 2',
+            url: 'https://drive.google.com/file/d/1fD8d9HEBo3IjxvlacsPpyeQ_URzOre5s/view?usp=drive_link',
+          },
+          {
+            title: 'Marhalah 3',
+            url: 'https://drive.google.com/file/d/1DIX6sOVRvcsimetNseOmkRPbdPWOAu41/view?usp=drive_link',
+          },
+        ],
+
+        fathul_ali: [
+          {
+            title: 'Marhalah 1',
+            url: 'https://drive.google.com/file/d/17NUvT-jGRW_ummcAnK_iOzkf3PKfqxl-/view?usp=drive_link',
+          },
+          {
+            title: 'Marhalah 2',
+            url: 'https://drive.google.com/file/d/1CVASOIJXV1XCdgr_Tou8KqkZhX8SooRw/view?usp=drive_link',
+          },
+          {
+            title: 'Marhalah 3',
+            url: 'https://drive.google.com/file/d/1Lc3PgrDDXzL5ylbjGnFK2I29RqANKHPi/view?usp=drive_link',
+          },
+        ],
+        aqidatuna: [
+          {
+            title: 'Marhalah 1',
+            url: 'https://drive.google.com/file/d/1P8DoStBcLk0GQzu5CYnr6cdKpKFOcVBZ/view?usp=drive_link',
+          },
+          {
+            title: 'Marhalah 2',
+            url: 'https://drive.google.com/file/d/1RW4VeZ4-rQ5tx85ip7OdGQv5NXziRBr3/view?usp=drive_link',
+          },
+          {
+            title: 'Marhalah 3',
+            url: 'https://drive.google.com/file/d/1ekzjSLmUSvR3-V8qToHQXXCl59HnZzJm/view?usp=drive_link',
+          },
+        ],
+        juz29: [
+          {
+            title: 'Setoran Juz 29',
+            url: 'https://drive.google.com/file/d/10K6lXijLzvc9jQOlPCi4fGPlCNYChUhD/view?usp=drive_link',
+          },
+        ],
+      };
+
+      document.querySelectorAll('.video-btn').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const kitab = btn.dataset.video;
+
+          videoList.innerHTML = '';
+
+          videos[kitab].forEach((video) => {
+            videoList.innerHTML += `
+                <a
+                    href="${video.url}"
+                    target="_blank"
+                    class="block p-3 rounded-lg border hover:bg-gray-100"
+                >
+                     ${video.title}
+                </a>
+            `;
+          });
+
+          videoModal.classList.remove('hidden');
+          videoModal.classList.add('flex');
+        });
+      });
+
+      closeVideoModal.addEventListener('click', () => {
+        videoModal.classList.add('hidden');
+        videoModal.classList.remove('flex');
       });
     </script>
   </body>
