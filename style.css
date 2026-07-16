@@ -206,3 +206,250 @@ body {
     grid-template-columns: 1fr !important;
   }
 }
+/* ======================================
+            MY TASK
+====================================== */
+
+.task-badge{
+
+    display:inline-block;
+
+    padding:10px 22px;
+
+    background:#F3E8FF;
+
+    color:#7C3AED;
+
+    border-radius:999px;
+
+    font-size:.9rem;
+
+    font-weight:600;
+
+}
+
+.task-card{
+
+    background:white;
+
+    border-radius:22px;
+
+    overflow:hidden;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.08);
+
+    transition:.35s;
+
+}
+
+.task-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 20px 50px rgba(0,0,0,.15);
+
+}
+
+.task-image{
+
+    overflow:hidden;
+
+}
+
+.task-image img{
+
+    width:100%;
+
+    height:240px;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+.task-card:hover img{
+
+    transform:scale(1.08);
+
+}
+
+.task-content{
+
+    padding:28px;
+
+}
+
+.task-category{
+
+    display:inline-block;
+
+    margin-bottom:12px;
+
+    font-size:.85rem;
+
+    font-weight:600;
+
+    color:#7C3AED;
+
+    background:#F3E8FF;
+
+    padding:6px 14px;
+
+    border-radius:999px;
+
+}
+
+.task-content h3{
+
+    font-size:1.45rem;
+
+    font-weight:700;
+
+    color:#1F2937;
+
+    margin-bottom:16px;
+
+}
+
+.task-content p{
+
+    color:#6B7280;
+
+    line-height:1.8;
+
+    margin-bottom:28px;
+
+}
+
+.task-btn{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:10px;
+
+    background:linear-gradient(
+        135deg,
+        #7C3AED,
+        #9333EA
+    );
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:14px;
+
+    border-radius:14px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.task-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 10px 25px rgba(124,58,237,.35);
+
+}
+
+.task-btn i{
+
+    font-size:1rem;
+
+}
+/* ============================
+   Journey Card
+============================ */
+
+.journey-card {
+    position: relative;
+    transition: all .35s ease;
+    cursor: pointer;
+}
+
+.journey-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 45px rgba(0,0,0,.12);
+}
+.journey-card .icon-box{
+    transition: .35s;
+}
+
+.journey-card:hover .icon-box{
+
+    transform: rotate(-8deg) scale(1.12);
+
+}
+.journey-btn i{
+
+    transition:.3s;
+
+}
+
+.journey-card:hover .journey-btn i{
+
+    transform:translateX(6px);
+
+}
+.journey-card::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:0;
+
+    left:-100%;
+
+    width:100%;
+
+    height:4px;
+
+    background:linear-gradient(
+        90deg,
+        transparent,
+        rgba(168,85,247,.9),
+        transparent
+    );
+
+    transition:.7s;
+
+}
+
+.journey-card:hover::before{
+
+    left:100%;
+
+}
+.icon-box{
+
+width:64px;
+height:64px;
+
+background:#f3e8ff;
+
+color:#7c3aed;
+
+border-radius:20px;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+font-size:30px;
+
+margin-bottom:24px;
+
+transition:.35s;
+
+}
